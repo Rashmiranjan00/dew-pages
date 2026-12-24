@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Dew</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #F7F7F5;
+      --card: #FFFFFF;
+      --text: #2A323D;
+      --muted: #5F6C7B;
+      --accent: #76879D;
+      --pill: #E8F1F8;
+      --border: #E6E4DF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.9rem; letter-spacing: -0.02em; }
+    h2 { margin: 28px 0 10px; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 12px 0 24px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .meta span {
+      background: var(--pill);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 500;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: #527CA8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: #F1F0EC;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+    @media (max-width: 600px) {
+      main { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Dew</h1>
+    <div class="meta">
+      <span>Effective: December 24, 2026</span>
+      <span>Package: dev.fraeloth.dewiconpack</span>
+      <span>100% Offline</span>
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>Dew is a completely offline Android icon pack. It is designed so that it does not collect, transmit, sell, or share personal user data.</p>
+
+    <h2>2. Offline-by-Design Architecture</h2>
+    <ul>
+      <li><strong>No Internet permission:</strong> The Android <code>INTERNET</code> permission is explicitly removed from the app manifest. The app cannot connect to the internet or transmit data.</li>
+      <li><strong>No accounts or sign-in:</strong> No login or user profile is required.</li>
+      <li><strong>No ads or analytics:</strong> No advertising, analytics, telemetry, or crash-reporting SDKs are included.</li>
+      <li><strong>No cloud backup:</strong> Android cloud backup and device-transfer extraction are disabled (<code>allowBackup="false"</code>).</li>
+    </ul>
+
+    <h2>3. Information Accessed On-Device</h2>
+    <p>Dew uses narrowly scoped Android <code>&lt;queries&gt;</code> intents (<code>ACTION_MAIN</code> with <code>CATEGORY_HOME</code> and <code>CATEGORY_LAUNCHER</code>) instead of <code>QUERY_ALL_PACKAGES</code>:</p>
+    <ul>
+      <li><strong>Installed launchers:</strong> Detected locally so you can apply the icon pack to a compatible launcher.</li>
+      <li><strong>Launchable apps:</strong> Checked locally to show how many installed apps are themed and to list unthemed apps on the <strong>Request</strong> tab.</li>
+    </ul>
+    <p>This information stays solely on your device unless you explicitly initiate an icon request email.</p>
+
+    <h2>4. Data Stored Locally</h2>
+    <ul>
+      <li><strong>Preferences &amp; favorites:</strong> Theme choice, label visibility, and favorite icons are stored locally in app-private storage (AndroidX DataStore).</li>
+      <li><strong>Saved icon requests:</strong> Request ZIP files are kept in app-private storage for up to 3 days in case an email fails or is cancelled. Expired files are deleted automatically, and you can delete any saved request immediately in the app.</li>
+    </ul>
+
+    <h2>5. Optional User-Initiated Icon Requests</h2>
+    <p>If you choose apps on the <strong>Request</strong> tab and tap <strong>Send email</strong>, Dew creates a local ZIP containing:</p>
+    <ul>
+      <li>Selected app names, package names, launcher activity names, and app versions</li>
+      <li>Rendered icon images of the selected apps for design reference</li>
+      <li>Device manufacturer, model, Android version, screen density, and default launcher package name</li>
+    </ul>
+    <p>No account IDs, contacts, locations, or personal files are included. Dew hands the ZIP via a read-only <code>FileProvider</code> URI to your chosen email app. Nothing is transmitted unless you send the email.</p>
+    <p>Emails sent to <a href="mailto:fraeloth.dev@gmail.com">fraeloth.dev@gmail.com</a> are used solely to create and map new icons and can be deleted upon request.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Dew does not collect personal information from anyone, including children under 13 (or the applicable age of digital consent).</p>
+
+    <h2>7. Data Deletion &amp; Contact</h2>
+    <p>Uninstalling Dew deletes all locally stored preferences, favorites, and saved request ZIPs. To request deletion of a previously emailed icon request, contact <a href="mailto:fraeloth.dev@gmail.com">fraeloth.dev@gmail.com</a>.</p>
+
+    <h2>8. Changes to This Policy</h2>
+    <p>Any future updates to this policy will be posted on this page with an updated effective date.</p>
+  </main>
+</body>
+</html>
